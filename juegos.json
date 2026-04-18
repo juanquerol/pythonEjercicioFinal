@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "titulo": "The Legend of Zelda",
+    "genero": "aventura",
+    "anio": 1986,
+    "plataforma": "NES",
+    "rating": 9.5
+  },
+  {
+    "id": 2,
+    "titulo": "Super Mario Bros",
+    "genero": "plataforma",
+    "anio": 1985,
+    "plataforma": "NES",
+    "rating": 9.0
+  },
+  {
+    "id": 3,
+    "titulo": "Mario Kart 8 Deluxe",
+    "genero": "carreras",
+    "anio": 2017,
+    "plataforma": "Nintendo Switch",
+    "rating": 8.5
+  },
+  {
+    "id": 4,
+    "titulo": "God Of War",
+    "genero": "Hack and Slash",
+    "anio": 2018,
+    "plataforma": "PS4",
+    "rating": 9
+  },
+  {
+    "id": 5,
+    "titulo": "Halo",
+    "genero": "disparos",
+    "anio": 2001,
+    "plataforma": "Xbox",
+    "rating": 9.6
+  }
+]
